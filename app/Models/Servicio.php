@@ -1,4 +1,5 @@
-﻿<?php
+﻿
+<?php
 
 class Servicio
 {
@@ -12,6 +13,7 @@ class Servicio
     public function obtenerTodos()
     {
         $sql = "SELECT * FROM servicios ORDER BY nombre ASC";
+
         $consulta = $this->conexion->prepare($sql);
         $consulta->execute();
 

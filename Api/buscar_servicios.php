@@ -1,3 +1,4 @@
+
 <?php
 
 header('Content-Type: application/json; charset=utf-8');
@@ -14,7 +15,8 @@ if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
     exit;
 }
 
-require_once '../config/conexion.php';
+// Conexión a la base de datos
+require_once __DIR__ . '/../config/conexion.php';
 
 // Obtener el texto de búsqueda
 $busqueda = isset($_GET['q']) ? trim($_GET['q']) : '';
@@ -25,13 +27,15 @@ try {
 
         $sql = "SELECT id_servicio, nombre, descripcion, precio
                 FROM servicios
-                WHERE nombre LIKE :query
+                WHERE nombre LIKE :busqueda_nombre
+                OR descripcion LIKE :busqueda_descripcion
                 ORDER BY nombre";
 
         $stmt = $pdo->prepare($sql);
 
         $stmt->execute([
-            ':query' => '%' . $busqueda . '%'
+            ':busqueda_nombre' => '%' . $busqueda . '%',
+            ':busqueda_descripcion' => '%' . $busqueda . '%'
         ]);
 
     } else {
@@ -45,7 +49,7 @@ try {
         $stmt->execute();
     }
 
-    $servicios = $stmt->fetchAll(PDO::FETCH_ASSOC);
+    $servicios = $stmt->fetchAll();
 
     http_response_code(200);
 
