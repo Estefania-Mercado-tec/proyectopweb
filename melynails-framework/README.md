@@ -619,3 +619,44 @@ El proyecto comenzó con el diseño y la maquetación de un sitio web y evolucio
 Los trabajos permitieron aplicar conocimientos de Frontend y Backend, seguridad web, bases de datos, programación PHP y utilización de frameworks.
 
 El resultado es un proyecto académico que integra las distintas etapas del desarrollo de una aplicación web, desde su planificación y diseño hasta la organización de su lógica y conexión con una base de datos.
+## 📸 Capturas de pantalla del proyecto
+
+### 1. Sitio funcionando
+
+![Sitio funcionando](capturas/sitio%20funcionando.jpeg)
+
+### 2. Configuración PHP
+
+![Configuración PHP](capturas/configuracion%20php.jpeg)
+
+### 3. Modularización SSI
+
+**Header**
+
+![Includes Header](capturas/includes%20header.jpeg)
+
+**Navegación**
+
+![Includes Nav](capturas/includes%20nav.jpeg)
+
+**Footer**
+
+![Includes Footer](capturas/includes%20footer.jpeg)
+
+### 4. Renderizado del lado del servidor (SSR)
+
+![SSR](capturas/SSR.jpeg)
+
+### 5. Variables de entorno
+
+![Variables de entorno](capturas/variables%20de%20entorno.jpeg)
+
+### 6. Búsquedas
+
+**Búsqueda administrativa**
+
+![Búsqueda administrativa](capturas/busqueda%20administrativa.png)
+
+**Búsqueda pública**
+
+![Búsqueda pública](capturas/busqueda%20publica.png)
